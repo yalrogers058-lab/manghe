@@ -1,60 +1,60 @@
-<!<!DOCTYPE html>
-<超文本标记语言 语言="zh-CN">
-<头>
-<元 字符集="UTF-8">
-<元 名字="viewport" 内容=宽度=设备宽度，初始缩放比例=1.0>
-<标题>思维盲盒研究所</标题>
-<风格>
-  身体 { background-color: #0f172a;颜色: #f8fafc;font-family: -apple-system, Blink Mac 系统字体, sans-serif; 显示: 屈伸; justify-content: 中心; 衬垫: 20小卖部; 边缘: 0; }
-  .卡片 { background-color: #1e293b;border-radius: 20小卖部; 衬垫: 24小卖部; max-width: 400小卖部; 宽度: 100%; box-shadow: 0 10小卖部 30小卖部 rgba(0,0,0,0.6); 溢出: 隐藏的; }
-  .标签 { background-color: rgba(34, 211, 238, 0.1); 颜色: #22d3ee;衬垫: 4小卖部 12小卖部; border-radius: 20小卖部; font-size: 12小卖部; font-weight: 大胆的; 边界: 1小卖部 固体 rgba(34, 211, 238, 0.2); }
-  h1 { font-size: 22小卖部; 边缘: 16小卖部 0 8小卖部 0; line-height: 1.4; }
-  P { 颜色: #94a3b8;font-size: 14小卖部; line-height: 1.6; margin-bottom: 20小卖部;}
-  .按钮 { 显示: 块; 宽度: 100%; text-align: 左边; background-color: #334155;边界: 1小卖部 固体 #475569; padding: 16px; border-radius: 12px; margin-bottom: 12px; color: #f8fafc; cursor: pointer; transition: all 0.2s ease; }
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>思维盲盒研究所</title>
+<style>
+  body { background-color: #0f172a; color: #f8fafc; font-family: -apple-system, BlinkMacSystemFont, sans-serif; display: flex; justify-content: center; padding: 20px; margin: 0; }
+  .card { background-color: #1e293b; border-radius: 20px; padding: 24px; max-width: 400px; width: 100%; box-shadow: 0 10px 30px rgba(0,0,0,0.6); overflow: hidden; }
+  .tag { background-color: rgba(34, 211, 238, 0.1); color: #22d3ee; padding: 4px 12px; border-radius: 20px; font-size: 12px; font-weight: bold; border: 1px solid rgba(34, 211, 238, 0.2); }
+  h1 { font-size: 22px; margin: 16px 0 8px 0; line-height: 1.4; }
+  p { color: #94a3b8; font-size: 14px; line-height: 1.6; margin-bottom: 20px;}
+  .btn { display: block; width: 100%; text-align: left; background-color: #334155; border: 1px solid #475569; padding: 16px; border-radius: 12px; margin-bottom: 12px; color: #f8fafc; cursor: pointer; transition: all 0.2s ease; }
   .btn:active { transform: scale(0.96); background-color: #475569; }
   .btn-title { color: #22d3ee; font-size: 12px; font-weight: bold; display: block; margin-bottom: 6px; }
   #result { display: none; background: #0b1120; padding: 24px; border-radius: 16px; border: 1px solid #334155; margin-top: 10px; }
   .gold { color: #fbbf24; }
   .highlight-box { background: #1e293b; padding: 12px; border-radius: 8px; margin: 16px 0; border: 1px solid #334155;}
   @keyframes fadeIn { from { opacity: 0; } to { opacity: 1; } }
-  @keyframes slideUp { from { opacity: 0; transform: translateY(25px); } to { 不透明性: 1; 改变: “translateY” 翻译为中文是“沿(0); } }
-  .fade-in { 动画: 淡入 0.4S ease-out; }
-  .slide-up { 动画: 向上滑动 0.5S cubic-bezier(0.16, 1, 0.3, 1); }
-</风格>
-</头>
-<身体>
-<级 班级="card">
-  <级 身份证="step1" 班级="fade-in">
-    <级 风格="text-align:中心;">
-      <跨度 班级="tag" 身份证="q-tag">剧场加载中</跨度>
-      <h1 身份证="q-title">获取剧本中...</h1>
-      <P 风格="text-align:左边;" 身份证="q-desc">请稍候...</P>
-    </级>
-    <按钮 班级="btn" 单击时="显示结果()">
-      <跨度 班级="btn-title">选项一</跨度><跨度 身份证="opt1">加载中</跨度>
-    </按钮>
-    <按钮 班级="btn" 单击时="显示结果()">
-      <跨度 班级="btn-title">选项二</跨度><跨度 身份证="opt2">加载中</跨度>
-    </按钮>
-    <按钮 班级="btn" 单击时="显示结果()">
-      <跨度 班级="btn-title">选项三</跨度><跨度 身份证="opt3">加载中</跨度>
-    </按钮>
-  </级>
+  @keyframes slideUp { from { opacity: 0; transform: translateY(25px); } to { opacity: 1; transform: translateY(0); } }
+  .fade-in { animation: fadeIn 0.4s ease-out; }
+  .slide-up { animation: slideUp 0.5s cubic-bezier(0.16, 1, 0.3, 1); }
+</style>
+</head>
+<body>
+<div class="card">
+  <div id="step1" class="fade-in">
+    <div style="text-align:center;">
+      <span class="tag" id="q-tag">剧场加载中</span>
+      <h1 id="q-title">获取剧本中...</h1>
+      <p style="text-align:left;" id="q-desc">请稍候...</p>
+    </div>
+    <button class="btn" onclick="showResult()">
+      <span class="btn-title">选项一</span><span id="opt1">加载中</span>
+    </button>
+    <button class="btn" onclick="showResult()">
+      <span class="btn-title">选项二</span><span id="opt2">加载中</span>
+    </button>
+    <button class="btn" onclick="showResult()">
+      <span class="btn-title">选项三</span><span id="opt3">加载中</span>
+    </button>
+  </div>
 
-  <级 身份证="result">
-    <级 风格="text-align:center;">
-        <跨度 class="tag" 风格="background: rgba(251, 191, 36, 0.1); color: #fbbf24; border-color: rgba(251, 191, 36, 0.2);">🔮 心理学硬核避坑卡班级跨度>
-        <h1 班级="gold" 风格="font-size: 20px;" 小卖部="r-title"身份证加载中</h1>
-    </级>
-    <级 班级="highlight-box">
-      <P style="margin:0; font-size:12px; color:#94a3b8;">你的限定称号：颜色溴风格<强大的 风格="color:white; font-size:15px; line-height:2;" id="r-badge"身份证加载中</强大的></P>
-    </级>
-    <P style="color:#cbd5e1; margin-bottom: 12px;"><强大的 小卖部="gold">💡 心理学降维打击：</强大的>风格跨度 身份证="r-critique">加载中</跨度></p>
+  <div id="result">
+    <div style="text-align:center;">
+        <span class="tag" style="background: rgba(251, 191, 36, 0.1); color: #fbbf24; border-color: rgba(251, 191, 36, 0.2);">🔮 心理学硬核避坑卡</span>
+        <h1 class="gold" style="font-size: 20px;" id="r-title">加载中</h1>
+    </div>
+    <div class="highlight-box">
+      <p style="margin:0; font-size:12px; color:#94a3b8;">你的限定称号：<br><strong style="color:white; font-size:15px; line-height:2;" id="r-badge">加载中</strong></p>
+    </div>
+    <p style="color:#cbd5e1; margin-bottom: 12px;"><strong class="gold">💡 心理学降维打击：</strong><span id="r-critique">加载中</span></p>
     <p style="color:#cbd5e1; margin-bottom: 24px;"><strong style="color:#22d3ee;">🛡️ 避坑心法：</strong><span id="r-advice">加载中</span></p>
     <button class="btn" style="text-align:center; background:#475569; font-weight:bold; margin-bottom:0;" onclick="reset()">← 重新抽取盲盒</button>
   </div>
-级div>
-剧本script>
+</div>
+<script>
   const database = [
     {tag: "六一八高危剧场", title: "凑单满减的致命诱惑", desc: "你正盯着购物车里 289 元的商品，而满减档位是“每满 300 减 50”。你会如何选择？", opt1: "疯狂凑单。哪怕买一箱根本不用的抽纸，也要拿下那 50 元！", opt2: "无情结算。为了 50 元多花额外的钱是不值的。", opt3: "我有我自己的骚操作 😎", rTitle: "沉没成本谬误<br>与 交易效用偏差", rBadge: "🏆 跨店满减数学满分怨种", rCritique: "别看星座了。你以为薅了羊毛，其实为了省下那 50 元，你付出了极高的心智成本，还额外花钱买了垃圾。", rAdvice: "买东西只看真实需求，不看商家的差价。真正的自由是拥有随时关掉页面的底气。"},
     {tag: "双标抠门剧场", title: "薛定谔的穷与外卖运费", desc: "你毫不犹豫地花了 200 块钱充游戏皮肤。但随后点夜宵时，发现原本 20 块钱的炸鸡，居然要收 5 块钱配送费！你会如何选择？", opt1: "瞬间暴怒，坚决不当冤大头，哪怕饿着肚子也要关掉软件。", opt2: "虽然心痛，但还是为了填饱肚子忍痛支付了 5 块钱运费。", opt3: "我有我自己的骚操作 😎", rTitle: "心理账户<br>(Mental Accounting)", rBadge: "🏆 五块钱运费硬核刺客", rCritique: "你以为你是理智消费，其实你只是被大脑骗了！娱乐账户的 200 块叫追求快乐，而运费账户多出的 5 块被归为绝对亏损。你的大脑放大了这微不足道的 5 块钱。", rAdvice: "钱就是钱，是不记名的。不要因为这笔钱贴着“运费”的标签就疯狂内耗，你的半小时情绪价值，远比 5 块钱更贵。"},
@@ -98,6 +98,6 @@
     loadRandomData();
   }
   loadRandomData();
-剧本script>
-身体body>
+</script>
+</body>
 </html>

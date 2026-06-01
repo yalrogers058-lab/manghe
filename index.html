@@ -1,0 +1,103 @@
+<!<!DOCTYPE html>
+<超文本标记语言 语言="zh-CN">
+<头>
+<元 字符集="UTF-8">
+<元 名字="viewport" 内容=宽度=设备宽度，初始缩放比例=1.0>
+<标题>思维盲盒研究所</标题>
+<风格>
+  身体 { background-color: #0f172a;颜色: #f8fafc;font-family: -apple-system, Blink Mac 系统字体, sans-serif; 显示: 屈伸; justify-content: 中心; 衬垫: 20小卖部; 边缘: 0; }
+  .卡片 { background-color: #1e293b;border-radius: 20小卖部; 衬垫: 24小卖部; max-width: 400小卖部; 宽度: 100%; box-shadow: 0 10小卖部 30小卖部 rgba(0,0,0,0.6); 溢出: 隐藏的; }
+  .标签 { background-color: rgba(34, 211, 238, 0.1); 颜色: #22d3ee;衬垫: 4小卖部 12小卖部; border-radius: 20小卖部; font-size: 12小卖部; font-weight: 大胆的; 边界: 1小卖部 固体 rgba(34, 211, 238, 0.2); }
+  h1 { font-size: 22小卖部; 边缘: 16小卖部 0 8小卖部 0; line-height: 1.4; }
+  P { 颜色: #94a3b8;font-size: 14小卖部; line-height: 1.6; margin-bottom: 20小卖部;}
+  .按钮 { 显示: 块; 宽度: 100%; text-align: 左边; background-color: #334155;边界: 1小卖部 固体 #475569; padding: 16px; border-radius: 12px; margin-bottom: 12px; color: #f8fafc; cursor: pointer; transition: all 0.2s ease; }
+  .btn:active { transform: scale(0.96); background-color: #475569; }
+  .btn-title { color: #22d3ee; font-size: 12px; font-weight: bold; display: block; margin-bottom: 6px; }
+  #result { display: none; background: #0b1120; padding: 24px; border-radius: 16px; border: 1px solid #334155; margin-top: 10px; }
+  .gold { color: #fbbf24; }
+  .highlight-box { background: #1e293b; padding: 12px; border-radius: 8px; margin: 16px 0; border: 1px solid #334155;}
+  @keyframes fadeIn { from { opacity: 0; } to { opacity: 1; } }
+  @keyframes slideUp { from { opacity: 0; transform: translateY(25px); } to { 不透明性: 1; 改变: “translateY” 翻译为中文是“沿(0); } }
+  .fade-in { 动画: 淡入 0.4S ease-out; }
+  .slide-up { 动画: 向上滑动 0.5S cubic-bezier(0.16, 1, 0.3, 1); }
+</风格>
+</头>
+<身体>
+<级 班级="card">
+  <级 身份证="step1" 班级="fade-in">
+    <级 风格="text-align:中心;">
+      <跨度 班级="tag" 身份证="q-tag">剧场加载中</跨度>
+      <h1 身份证="q-title">获取剧本中...</h1>
+      <P 风格="text-align:左边;" 身份证="q-desc">请稍候...</P>
+    </级>
+    <按钮 班级="btn" 单击时="显示结果()">
+      <跨度 班级="btn-title">选项一</跨度><跨度 身份证="opt1">加载中</跨度>
+    </按钮>
+    <按钮 班级="btn" 单击时="显示结果()">
+      <跨度 班级="btn-title">选项二</跨度><跨度 身份证="opt2">加载中</跨度>
+    </按钮>
+    <按钮 班级="btn" 单击时="显示结果()">
+      <跨度 班级="btn-title">选项三</跨度><跨度 身份证="opt3">加载中</跨度>
+    </按钮>
+  </级>
+
+  <级 身份证="result">
+    <级 风格="text-align:center;">
+        <跨度 class="tag" 风格="background: rgba(251, 191, 36, 0.1); color: #fbbf24; border-color: rgba(251, 191, 36, 0.2);">🔮 心理学硬核避坑卡班级跨度>
+        <h1 班级="gold" 风格="font-size: 20px;" 小卖部="r-title"身份证加载中</h1>
+    </级>
+    <级 班级="highlight-box">
+      <P style="margin:0; font-size:12px; color:#94a3b8;">你的限定称号：颜色溴风格<强大的 风格="color:white; font-size:15px; line-height:2;" id="r-badge"身份证加载中</强大的></P>
+    </级>
+    <P style="color:#cbd5e1; margin-bottom: 12px;"><强大的 小卖部="gold">💡 心理学降维打击：</强大的>风格跨度 身份证="r-critique">加载中</跨度></p>
+    <p style="color:#cbd5e1; margin-bottom: 24px;"><strong style="color:#22d3ee;">🛡️ 避坑心法：</strong><span id="r-advice">加载中</span></p>
+    <button class="btn" style="text-align:center; background:#475569; font-weight:bold; margin-bottom:0;" onclick="reset()">← 重新抽取盲盒</button>
+  </div>
+级div>
+剧本script>
+  const database = [
+    {tag: "六一八高危剧场", title: "凑单满减的致命诱惑", desc: "你正盯着购物车里 289 元的商品，而满减档位是“每满 300 减 50”。你会如何选择？", opt1: "疯狂凑单。哪怕买一箱根本不用的抽纸，也要拿下那 50 元！", opt2: "无情结算。为了 50 元多花额外的钱是不值的。", opt3: "我有我自己的骚操作 😎", rTitle: "沉没成本谬误<br>与 交易效用偏差", rBadge: "🏆 跨店满减数学满分怨种", rCritique: "别看星座了。你以为薅了羊毛，其实为了省下那 50 元，你付出了极高的心智成本，还额外花钱买了垃圾。", rAdvice: "买东西只看真实需求，不看商家的差价。真正的自由是拥有随时关掉页面的底气。"},
+    {tag: "双标抠门剧场", title: "薛定谔的穷与外卖运费", desc: "你毫不犹豫地花了 200 块钱充游戏皮肤。但随后点夜宵时，发现原本 20 块钱的炸鸡，居然要收 5 块钱配送费！你会如何选择？", opt1: "瞬间暴怒，坚决不当冤大头，哪怕饿着肚子也要关掉软件。", opt2: "虽然心痛，但还是为了填饱肚子忍痛支付了 5 块钱运费。", opt3: "我有我自己的骚操作 😎", rTitle: "心理账户<br>(Mental Accounting)", rBadge: "🏆 五块钱运费硬核刺客", rCritique: "你以为你是理智消费，其实你只是被大脑骗了！娱乐账户的 200 块叫追求快乐，而运费账户多出的 5 块被归为绝对亏损。你的大脑放大了这微不足道的 5 块钱。", rAdvice: "钱就是钱，是不记名的。不要因为这笔钱贴着“运费”的标签就疯狂内耗，你的半小时情绪价值，远比 5 块钱更贵。"},
+    {tag: "跟风入坑剧场", title: "蝴蝶效应式的破产", desc: "你在网上刷到了一个超级好看且只要 15 块钱的手机壳，果断拿下。收到货后，发现它和你的旧耳机盒一点都不搭。此时你会？", opt1: "立刻去下单同色系的耳机套、挂绳，甚至为了配它买件新衣服。", opt2: "觉得不搭就不搭呗，15 块钱的东西，能保护手机就行。", opt3: "我有我自己的骚操作 😎", rTitle: "狄德罗效应<br>(Diderot Effect)", rBadge: "🏆 强迫症配套晚期患者", rCritique: "你以为在追求美感，其实是被“愈得愈不足”的连环陷阱套牢了。为了一个便宜的起因，买下了一堆昂贵的无用周边。", rAdvice: "物品是为你服务的工具，不是让你用来给它们“找对象”的。斩断购物链条的最好方法，就是别买那个看似便宜的起因。"},
+    {tag: "性价比陷阱剧场", title: "奶茶店的中杯陷阱", desc: "本来只想解个渴。看了一眼菜单：中杯 16 元，大杯 19 元，超大杯 21 元。此时你会如何选择？", opt1: "果断买超大杯！只比大杯贵 2 块钱，容量多了一倍，简直赚翻了！", opt2: "坚持初衷，就买中杯，喝不完也是浪费。", opt3: "我有我自己的骚操作 😎", rTitle: "诱饵效应<br>(Decoy Effect)", rBadge: "🏆 精打细算的大冤种", rCritique: "商家根本没指望你买 19 元的大杯，那就是个“诱饵”。有了它做对比，你会产生“超大杯占了巨大便宜”的错觉。商家成功让你把预算硬生生提高了。", rAdvice: "永远记住你的“初始需求”是什么。只要超过了你原本打算花的钱，不管看起来多划算，你都是被反薅的一方。"},
+    {tag: "打折狂欢剧场", title: "划线价的魔力", desc: "一件原价 1000 元的外套，现在挂着“限时特卖 300 元”的牌子。你原本没打算买衣服，此时你会？", opt1: "果断拿下！立省 700 块，这种便宜不占白不占。", opt2: "看一眼就走。不需要的东西，卖 30 块我也嫌贵。", opt3: "我有我自己的骚操作 😎", rTitle: "锚定效应<br>(Anchoring Effect)", rBadge: "🏆 划线价忠实信徒", rCritique: "你没有在为衣服本身的价值买单，而是在为“1000减到300”的这个落差感掏钱。原价只是商家植入你大脑的锚。", rAdvice: "把商家的原价标签在心里划掉。问问自己：如果这件衣服原本就标价 300 且没有打折，我还会买吗？"},
+    {tag: "网红打卡剧场", title: "排队两小时的面包", desc: "一家新开的网红面包店门前排了长达两小时的队伍，朋友圈里全都在发它的打卡照。你会？", opt1: "立刻加入队伍！这么多人排队肯定好吃，我也要发朋友圈。", opt2: "转身去便利店买个三明治。两小时时间比面包贵多了。", opt3: "我有我自己的骚操作 😎", rTitle: "羊群效应<br>(Bandwagon Effect)", rBadge: "🏆 朋友圈排队气氛组", rCritique: "你买的不是面包，是社交货币。群体的狂热直接蒙蔽了你对时间和口味的独立判断，让你交了高昂的“从众税”。", rAdvice: "给自己的时间定个时薪。如果你的时间值 50 块一小时，这个面包的真实成本就是 100 块加上售价。它还香吗？"},
+    {tag: "免费体验剧场", title: "七天免费试用的陷阱", desc: "某应用弹出“前7天免费体验VIP，到期自动续费”。你想用的一个功能刚好需要VIP。你会？", opt1: "先开通免费试用再说，结果第二个月扣费了才想起来。", opt2: "直接找其他免费平替，坚决不开免密支付和连续包月。", opt3: "我有我自己的骚操作 😎", rTitle: "禀赋效应<br>(Endowment Effect)", rBadge: "🏆 自动续费首席赞助商", rCritique: "一旦你“免费拥有”了特权，大脑就会把它当成私有财产。让你取消续费，你会产生强烈的剥夺感和损失感。", rAdvice: "把“免费试用”都看作高级钓鱼陷阱。如果第一天你就不愿意掏包月费，第七天也不该掏。开通后立刻去关闭自动扣款。"}
+  ];
+  function loadRandomData() {
+    const randomIndex = Math.floor(Math.random() * database.length);
+    const data = database[randomIndex];
+    document.getElementById('q-tag').innerHTML = data.tag;
+    document.getElementById('q-title').innerHTML = data.title;
+    document.getElementById('q-desc').innerHTML = data.desc;
+    document.getElementById('opt1').innerHTML = data.opt1;
+    document.getElementById('opt2').innerHTML = data.opt2;
+    document.getElementById('opt3').innerHTML = data.opt3;
+    document.getElementById('r-title').innerHTML = data.rTitle;
+    document.getElementById('r-badge').innerHTML = data.rBadge;
+    document.getElementById('r-critique').innerHTML = data.rCritique;
+    document.getElementById('r-advice').innerHTML = data.rAdvice;
+  }
+  function showResult() {
+    const step1 = document.getElementById('step1');
+    const result = document.getElementById('result');
+    step1.style.display = 'none';
+    result.style.display = 'block';
+    result.classList.remove('slide-up');
+    void result.offsetWidth; 
+    result.classList.add('slide-up');
+  }
+  function reset() {
+    const step1 = document.getElementById('step1');
+    const result = document.getElementById('result');
+    result.style.display = 'none';
+    step1.style.display = 'block';
+    step1.classList.remove('fade-in');
+    void step1.offsetWidth;
+    step1.classList.add('fade-in');
+    loadRandomData();
+  }
+  loadRandomData();
+剧本script>
+身体body>
+</html>
